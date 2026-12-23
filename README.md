@@ -110,15 +110,11 @@ The dataset is not included in this repository.
 
 Open `sepsis_miniproject_final_viva.ipynb` using Jupyter Notebook or JupyterLab and execute the cells in order.
 
-## Research Disclaimer
-
-This project is developed for academic and educational purposes. It is an experimental machine learning implementation and is not intended to provide medical diagnoses or replace professional clinical judgement.
-
 ## Author
 
-**[Your Name]**
+Seetharaman p p
 
-B.Sc. Computer Science
+Master of computer application
 
 ## Reference
 
