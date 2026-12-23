@@ -1,0 +1,19 @@
+# Dataset
+data/
+*.psv
+*.zip
+
+# Generated patient-level data and outputs
+sepsis_replication_outputs/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
